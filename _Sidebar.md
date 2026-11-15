@@ -25,6 +25,7 @@
 - [小型の LLM（要約・タグの提案・質問に答える）](admin-llm)
 - [音声・動画の文字起こし（任意）](admin-asr)
 - [通知](admin-notifications)
+- [異常の通知と更新](admin-security-notify)
 - [検索と候補の調整](admin-tuning)
 - [状態の確認](admin-monitoring)
 - [更新](admin-upgrade)
